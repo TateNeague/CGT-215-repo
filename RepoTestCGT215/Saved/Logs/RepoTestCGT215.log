@@ -2656,3 +2656,44 @@ LogConfig: Set CVar [[con.DebugEarlyDefault:1]]
 [2025.08.28-18.05.14:216][444]LogUObjectHash: Compacting FUObjectHashTables data took   0.43ms
 [2025.08.28-18.05.14:834][500]LogDerivedDataCache: C:/Users/natet/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.001 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
 [2025.08.28-18.05.15:862][592]LogUObjectHash: Compacting FUObjectHashTables data took   0.22ms
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: ================================================
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Total job queries 1,593, among them cache hits 4 (0.25%), DDC hits 107 (6.72%), Duplicates 224 (14.06%)
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Tracking 1,365 distinct input hashes that result in 1,121 distinct outputs (82.12%)
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: RAM used: 805.95 KiB of 1.60 GiB budget. Usage: 0.05%
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Shaders Compiled: 1,258
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Jobs assigned 1,258, completed 1,258 (100%)
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Average time worker was idle: 1.14 s
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Time job spent in pending queue: average 17.59 s, longest 46.84 s
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Job execution time: average 6.42 s, max 32.62 s
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Job life time (pending + execution): average 24.01 s, max 49.30
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Shader code size: average 11.235 KiB, min 1.199 KiB, max 49.212 KiB
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 84.06 s
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  1.09%
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Jobs were issued in 193 batches (only local compilation was used), average 6.52 jobs/batch
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Average processing rate: 14.96 jobs/sec
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Total thread time: 1,129.497 s
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Total thread preprocess time: 22.155 s
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Percentage time preprocessing: 1.96%
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Effective parallelization: 13.44 (times faster than compiling all shaders on one thread). Compare with number of workers: 16
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    2 times, average 13.60 sec, max 25.01 sec, min 2.20 sec)
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display:                         TBasePassCSFNoLightMapPolicySkylight (compiled    2 times, average 11.06 sec, max 20.15 sec, min 1.97 sec)
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS (compiled   16 times, average 4.89 sec, max 22.80 sec, min 0.50 sec)
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    2 times, average 4.44 sec, max 7.23 sec, min 1.64 sec)
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled   21 times, average 4.20 sec, max 24.29 sec, min 0.61 sec)
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 38.04% of total time (compiled  260 times, average 1.65 sec, max 3.93 sec, min 0.00 sec)
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 7.80% of total time (compiled   21 times, average 4.20 sec, max 24.29 sec, min 0.61 sec)
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display:                                      FPathTracingMaterialCHS - 6.93% of total time (compiled   16 times, average 4.89 sec, max 22.80 sec, min 0.50 sec)
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display:                                             FDebugViewModePS - 6.08% of total time (compiled   24 times, average 2.86 sec, max 25.34 sec, min 0.77 sec)
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 4.42% of total time (compiled   32 times, average 1.56 sec, max 15.25 sec, min 0.29 sec)
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: === Material stats ===
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Materials Cooked:        0
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Materials Translated:    130
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Material Total Translate Time: 0.11 s
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Material Translation Only: 0.03 s (29%)
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2025.08.28-18.07.18:949][169]LogShaderCompilers: Display: ================================================
